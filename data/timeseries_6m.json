@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:00:00+09:00",
+  "generated_at": "2026-11-30T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,7 +14,7 @@
       "items": [
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 7602
+          "minutes": 7457
         },
         {
           "game": "Guilty Gear: Strive",
@@ -26,15 +26,15 @@
         },
         {
           "game": "DNF Duel",
-          "minutes": 2840
+          "minutes": 2426
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 2551
+          "minutes": 2256
         },
         {
           "game": "Strinova",
-          "minutes": 1697
+          "minutes": 1623
         },
         {
           "game": "Dead by Daylight",
@@ -42,15 +42,15 @@
         },
         {
           "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 1108
-        },
-        {
-          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 931
+          "minutes": 1093
         },
         {
           "game": "Neverness to Everness",
           "minutes": 854
+        },
+        {
+          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+          "minutes": 836
         },
         {
           "game": "TEVI",
@@ -73,12 +73,12 @@
           "minutes": 371
         },
         {
-          "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 367
-        },
-        {
           "game": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
           "minutes": 329
+        },
+        {
+          "game": "ARKNIGHTS: ENDFIELD",
+          "minutes": 322
         },
         {
           "game": "Persona5: The Phantom X",
@@ -153,16 +153,8 @@
           "minutes": 65
         },
         {
-          "game": "Backpack Battles",
-          "minutes": 60
-        },
-        {
           "game": "Dragon Ball: The Breakers",
           "minutes": 54
-        },
-        {
-          "game": "アラド戦記",
-          "minutes": 52
         },
         {
           "game": "The Rumble Fish 2",
@@ -175,10 +167,6 @@
         {
           "game": "Street Fighter 6",
           "minutes": 47
-        },
-        {
-          "game": "Fatal Fury: City of the Wolves",
-          "minutes": 40
         },
         {
           "game": "Far Cry® 4",
@@ -205,7 +193,7 @@
           "minutes": 29
         },
         {
-          "game": "TEKKEN 8",
+          "game": "Fatal Fury: City of the Wolves",
           "minutes": 26
         },
         {
@@ -239,10 +227,6 @@
         {
           "game": "Overwatch",
           "minutes": 14
-        },
-        {
-          "game": "Guns of Icarus Alliance",
-          "minutes": 10
         },
         {
           "game": "Invincible VS",
@@ -294,6 +278,10 @@
         },
         {
           "game": "The Sushi Spinnery",
+          "minutes": 2
+        },
+        {
+          "game": "アラド戦記",
           "minutes": 2
         },
         {
@@ -1335,41 +1323,93 @@
       ]
     },
     {
-      "bucket_type": "day",
+      "bucket_type": "week",
       "start_date": "2026-11-23",
-      "end_date": "2026-11-23",
+      "end_date": "2026-11-29",
       "items": [
         {
+          "game": "DNF DUEL",
+          "minutes": 1167
+        },
+        {
+          "game": "Million Arthur: Arcana Blood",
+          "minutes": 736
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 729
+        },
+        {
+          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
+          "minutes": 388
+        },
+        {
+          "game": "StarWard",
+          "minutes": 301
+        },
+        {
           "game": "Arknights: Endfield",
-          "minutes": 155
+          "minutes": 277
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 100
+          "minutes": 222
+        },
+        {
+          "game": "Wuthering Waves",
+          "minutes": 146
+        },
+        {
+          "game": "ARKNIGHTS: ENDFIELD",
+          "minutes": 130
+        },
+        {
+          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+          "minutes": 129
         },
         {
           "game": "Yu-Gi-Oh! Master Duel",
           "minutes": 100
         },
         {
+          "game": "Escape from Tarkov",
+          "minutes": 86
+        },
+        {
+          "game": "Street Fighter 6",
+          "minutes": 84
+        },
+        {
           "game": "Magic: The Gathering Arena",
           "minutes": 67
         },
         {
-          "game": "Wuthering Waves",
-          "minutes": 56
+          "game": "Avatar Legends: The Fighting Game",
+          "minutes": 46
         },
         {
-          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
-          "minutes": 41
+          "game": "Overwatch",
+          "minutes": 45
         },
         {
-          "game": "DNF DUEL",
-          "minutes": 39
+          "game": "Fatal Fury: City of the Wolves",
+          "minutes": 18
         },
         {
           "game": "MTGA",
           "minutes": 17
+        },
+        {
+          "game": "Zenless Zone Zero",
+          "minutes": 16
+        },
+        {
+          "game": "WITCH ON THE HOLY NIGHT",
+          "minutes": 9
+        },
+        {
+          "game": "Strinova",
+          "minutes": 6
         },
         {
           "game": "Duet Night Abyss",
@@ -1571,11 +1611,54 @@
       "items": [
         {
           "game": "DNF DUEL",
-          "minutes": 123
+          "minutes": 522
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 372
+        },
+        {
+          "game": "StarWard",
+          "minutes": 69
+        },
+        {
+          "game": "Million Arthur: Arcana Blood",
+          "minutes": 67
         },
         {
           "game": "Street Fighter 6",
-          "minutes": 46
+          "minutes": 57
+        },
+        {
+          "game": "Fatal Fury: City of the Wolves",
+          "minutes": 18
+        },
+        {
+          "game": "Strinova",
+          "minutes": 3
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "items": [
+        {
+          "game": "StarWard",
+          "minutes": 15
+        },
+        {
+          "game": "WITCH ON THE HOLY NIGHT",
+          "minutes": 15
+        },
+        {
+          "game": "Sakura Arms: Radiant Duels",
+          "minutes": 12
+        },
+        {
+          "game": "Sakura Arms ~Radiant Duels~ Demo",
+          "minutes": 1
         }
       ]
     }
