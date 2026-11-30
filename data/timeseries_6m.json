@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:00:00+09:00",
+  "generated_at": "2026-12-01T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,27 +14,27 @@
       "items": [
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 7457
+          "minutes": 7281
         },
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 6111
+          "minutes": 6082
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 4398
+          "minutes": 4389
         },
         {
           "game": "DNF Duel",
-          "minutes": 2426
+          "minutes": 2067
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 2256
+          "minutes": 1806
         },
         {
           "game": "Strinova",
-          "minutes": 1623
+          "minutes": 1593
         },
         {
           "game": "Dead by Daylight",
@@ -101,10 +101,6 @@
           "minutes": 147
         },
         {
-          "game": "MapleStory",
-          "minutes": 131
-        },
-        {
           "game": "TETR.IO",
           "minutes": 128
         },
@@ -125,15 +121,15 @@
           "minutes": 98
         },
         {
+          "game": "MapleStory",
+          "minutes": 97
+        },
+        {
           "game": "GRADIUS ORIGINS",
           "minutes": 82
         },
         {
           "game": "MTGA",
-          "minutes": 82
-        },
-        {
-          "game": "The Rumble Fish +",
           "minutes": 82
         },
         {
@@ -278,10 +274,6 @@
         },
         {
           "game": "The Sushi Spinnery",
-          "minutes": 2
-        },
-        {
-          "game": "アラド戦記",
           "minutes": 2
         },
         {
@@ -1019,89 +1011,165 @@
       ]
     },
     {
-      "bucket_type": "week",
-      "start_date": "2026-10-26",
-      "end_date": "2026-11-01",
+      "bucket_type": "month",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-30",
       "items": [
         {
-          "game": "BlazBlue: Continuum Shift Extend",
-          "minutes": 1949
+          "game": "DNF DUEL",
+          "minutes": 3922
         },
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 790
+          "minutes": 2479
+        },
+        {
+          "game": "BlazBlue: Continuum Shift Extend",
+          "minutes": 2120
+        },
+        {
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 1294
+        },
+        {
+          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
+          "minutes": 1010
+        },
+        {
+          "game": "Million Arthur: Arcana Blood",
+          "minutes": 736
+        },
+        {
+          "game": "Fatal Fury: City of the Wolves",
+          "minutes": 661
         },
         {
           "game": "StarWard",
-          "minutes": 453
-        },
-        {
-          "game": "Strinova",
-          "minutes": 193
+          "minutes": 642
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 133
+          "minutes": 434
         },
         {
-          "game": "Street Fighter 6",
-          "minutes": 111
+          "game": "Sakura Arms: Radiant Duels",
+          "minutes": 376
+        },
+        {
+          "game": "Strinova",
+          "minutes": 326
+        },
+        {
+          "game": "Arknights: Endfield",
+          "minutes": 307
+        },
+        {
+          "game": "Sakura Arms ~Radiant Duels~ Demo",
+          "minutes": 299
+        },
+        {
+          "game": "Phantom Breaker: Omnia",
+          "minutes": 225
+        },
+        {
+          "game": "Yu-Gi-Oh! Master Duel",
+          "minutes": 154
+        },
+        {
+          "game": "ARKNIGHTS: ENDFIELD",
+          "minutes": 131
+        },
+        {
+          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+          "minutes": 129
         },
         {
           "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 93
+          "minutes": 110
         },
         {
-          "game": "DNF DUEL",
-          "minutes": 75
+          "game": "Overwatch",
+          "minutes": 97
+        },
+        {
+          "game": "Avatar Legends: The Fighting Game",
+          "minutes": 90
+        },
+        {
+          "game": "Escape from Tarkov",
+          "minutes": 86
+        },
+        {
+          "game": "Street Fighter 6",
+          "minutes": 84
+        },
+        {
+          "game": "Duet Night Abyss",
+          "minutes": 67
+        },
+        {
+          "game": "Magic: The Gathering Arena",
+          "minutes": 67
+        },
+        {
+          "game": "Ultra Street Fighter IV",
+          "minutes": 61
+        },
+        {
+          "game": "TBH: Task Bar Hero",
+          "minutes": 56
         },
         {
           "game": "Minecraft",
           "minutes": 47
         },
         {
-          "game": "Yu-Gi-Oh! Master Duel",
-          "minutes": 39
+          "game": "FINAL FANTASY XIV Online Free Trial",
+          "minutes": 46
         },
         {
-          "game": "Antivirus Survivors 2003 Professional",
-          "minutes": 38
-        },
-        {
-          "game": "Fatal Fury: City of the Wolves",
-          "minutes": 36
-        },
-        {
-          "game": "Monster Hunter: World",
-          "minutes": 33
-        },
-        {
-          "game": "Phantom Breaker: Omnia",
-          "minutes": 27
-        },
-        {
-          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
-          "minutes": 26
-        },
-        {
-          "game": "Granblue Fantasy Versus: Rising",
+          "game": "WITCH ON THE HOLY NIGHT",
           "minutes": 24
         },
         {
-          "game": "Shadowverse: Worlds Beyond",
+          "game": "KIOU",
+          "minutes": 20
+        },
+        {
+          "game": "MTGA",
           "minutes": 17
         },
         {
-          "game": "Street Fighter V",
-          "minutes": 5
+          "game": "Shadowverse: Worlds Beyond",
+          "minutes": 16
         },
         {
-          "game": "Arknights: Endfield",
-          "minutes": 4
+          "game": "Zenless Zone Zero",
+          "minutes": 16
         },
         {
-          "game": "Avatar Legends: The Fighting Game",
+          "game": "TEKKEN 8",
+          "minutes": 14
+        },
+        {
+          "game": "Street Fighter 30th Anniversary Collection",
+          "minutes": 9
+        },
+        {
+          "game": "Bedrock Cosmos",
           "minutes": 2
+        },
+        {
+          "game": "Antivirus Survivors 2003 Professional",
+          "minutes": 1
+        },
+        {
+          "game": "Monster Hunter: World",
+          "minutes": 1
+        },
+        {
+          "game": "Rivals of Aether",
+          "minutes": 1
         }
       ]
     },
@@ -1419,45 +1487,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-11-24",
-      "end_date": "2026-11-24",
-      "items": [
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 194
-        },
-        {
-          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
-          "minutes": 172
-        },
-        {
-          "game": "StarWard",
-          "minutes": 156
-        },
-        {
-          "game": "DNF DUEL",
-          "minutes": 143
-        },
-        {
-          "game": "Overwatch",
-          "minutes": 45
-        },
-        {
-          "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 35
-        },
-        {
-          "game": "Arknights: Endfield",
-          "minutes": 22
-        },
-        {
-          "game": "Strinova",
-          "minutes": 3
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-11-25",
       "end_date": "2026-11-25",
       "items": [
@@ -1645,6 +1674,14 @@
       "end_date": "2026-11-30",
       "items": [
         {
+          "game": "Sakura Arms: Radiant Duels",
+          "minutes": 376
+        },
+        {
+          "game": "DNF DUEL",
+          "minutes": 177
+        },
+        {
           "game": "StarWard",
           "minutes": 15
         },
@@ -1653,12 +1690,23 @@
           "minutes": 15
         },
         {
-          "game": "Sakura Arms: Radiant Duels",
-          "minutes": 12
-        },
-        {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
           "minutes": 1
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-01",
+      "items": [
+        {
+          "game": "DNF DUEL",
+          "minutes": 180
+        },
+        {
+          "game": "Sakura Arms: Radiant Duels",
+          "minutes": 12
         }
       ]
     }
