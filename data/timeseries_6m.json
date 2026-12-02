@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:00:01+09:00",
+  "generated_at": "2026-12-03T01:00:01+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -18,11 +18,11 @@
         },
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 5997
+          "minutes": 5499
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 4389
+          "minutes": 4288
         },
         {
           "game": "DNF Duel",
@@ -42,15 +42,11 @@
         },
         {
           "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 1093
+          "minutes": 991
         },
         {
           "game": "Neverness to Everness",
-          "minutes": 854
-        },
-        {
-          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 696
+          "minutes": 820
         },
         {
           "game": "TEVI",
@@ -61,24 +57,20 @@
           "minutes": 471
         },
         {
+          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+          "minutes": 449
+        },
+        {
           "game": "MELTY BLOOD: TYPE LUMINA",
-          "minutes": 405
+          "minutes": 388
         },
         {
           "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
           "minutes": 382
         },
         {
-          "game": "Ultimate Marvel vs. Capcom 3",
-          "minutes": 371
-        },
-        {
           "game": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
           "minutes": 329
-        },
-        {
-          "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 306
         },
         {
           "game": "Persona5: The Phantom X",
@@ -87,6 +79,10 @@
         {
           "game": "BlazBlue: Cross Tag Battle",
           "minutes": 192
+        },
+        {
+          "game": "ARKNIGHTS: ENDFIELD",
+          "minutes": 162
         },
         {
           "game": "Astral Party",
@@ -182,6 +178,10 @@
         },
         {
           "game": "Rhythm Doctor",
+          "minutes": 33
+        },
+        {
+          "game": "Ultimate Marvel vs. Capcom 3",
           "minutes": 33
         },
         {
@@ -1487,57 +1487,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-11-26",
-      "end_date": "2026-11-26",
-      "items": [
-        {
-          "game": "Million Arthur: Arcana Blood",
-          "minutes": 275
-        },
-        {
-          "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 130
-        },
-        {
-          "game": "DNF DUEL",
-          "minutes": 73
-        },
-        {
-          "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 60
-        },
-        {
-          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
-          "minutes": 57
-        },
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 52
-        },
-        {
-          "game": "Avatar Legends: The Fighting Game",
-          "minutes": 46
-        },
-        {
-          "game": "StarWard",
-          "minutes": 27
-        },
-        {
-          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-          "minutes": 22
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 6
-        },
-        {
-          "game": "Arknights: Endfield",
-          "minutes": 5
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-11-27",
       "end_date": "2026-11-27",
       "items": [
@@ -1690,11 +1639,38 @@
       "items": [
         {
           "game": "Sakura Arms: Radiant Duels",
-          "minutes": 69
+          "minutes": 480
+        },
+        {
+          "game": "DNF DUEL",
+          "minutes": 45
+        },
+        {
+          "game": "Duet Night Abyss",
+          "minutes": 26
         },
         {
           "game": "Yu-Gi-Oh! Master Duel",
           "minutes": 22
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "items": [
+        {
+          "game": "Sakura Arms: Radiant Duels",
+          "minutes": 142
+        },
+        {
+          "game": "Duet Night Abyss",
+          "minutes": 20
+        },
+        {
+          "game": "DNF DUEL",
+          "minutes": 10
         }
       ]
     }
