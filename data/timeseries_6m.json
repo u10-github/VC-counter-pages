@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:00:01+09:00",
+  "generated_at": "2026-12-04T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,39 +14,39 @@
       "items": [
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 7177
+          "minutes": 7128
         },
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 5499
+          "minutes": 5409
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 4288
+          "minutes": 4073
         },
         {
           "game": "DNF Duel",
-          "minutes": 2067
+          "minutes": 1959
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 1806
+          "minutes": 1722
         },
         {
           "game": "Strinova",
-          "minutes": 1579
+          "minutes": 1477
         },
         {
           "game": "Dead by Daylight",
-          "minutes": 1375
+          "minutes": 1276
         },
         {
           "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 991
+          "minutes": 729
         },
         {
           "game": "Neverness to Everness",
-          "minutes": 820
+          "minutes": 613
         },
         {
           "game": "TEVI",
@@ -61,12 +61,12 @@
           "minutes": 449
         },
         {
-          "game": "MELTY BLOOD: TYPE LUMINA",
-          "minutes": 388
-        },
-        {
           "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
           "minutes": 382
+        },
+        {
+          "game": "MELTY BLOOD: TYPE LUMINA",
+          "minutes": 362
         },
         {
           "game": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
@@ -81,20 +81,12 @@
           "minutes": 192
         },
         {
-          "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 162
-        },
-        {
           "game": "Astral Party",
-          "minutes": 157
+          "minutes": 145
         },
         {
           "game": "StarWard",
-          "minutes": 147
-        },
-        {
-          "game": "Yu-Gi-Oh! Master Duel",
-          "minutes": 147
+          "minutes": 145
         },
         {
           "game": "TETR.IO",
@@ -111,6 +103,10 @@
         {
           "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
           "minutes": 106
+        },
+        {
+          "game": "Yu-Gi-Oh! Master Duel",
+          "minutes": 105
         },
         {
           "game": "DJMAX RESPECT V",
@@ -133,8 +129,8 @@
           "minutes": 78
         },
         {
-          "game": "Forza Horizon 6",
-          "minutes": 78
+          "game": "ARKNIGHTS: ENDFIELD",
+          "minutes": 68
         },
         {
           "game": "Rainbow Six Siege",
@@ -157,10 +153,6 @@
           "minutes": 49
         },
         {
-          "game": "Street Fighter 6",
-          "minutes": 47
-        },
-        {
           "game": "Far Cry® 4",
           "minutes": 37
         },
@@ -173,19 +165,15 @@
           "minutes": 35
         },
         {
-          "game": "Hunter x Hunter: Nen x Impact",
-          "minutes": 33
-        },
-        {
           "game": "Rhythm Doctor",
           "minutes": 33
         },
         {
-          "game": "Ultimate Marvel vs. Capcom 3",
-          "minutes": 33
+          "game": "DOOM",
+          "minutes": 29
         },
         {
-          "game": "DOOM",
+          "game": "Street Fighter 6",
           "minutes": 29
         },
         {
@@ -223,10 +211,6 @@
         {
           "game": "Overwatch",
           "minutes": 14
-        },
-        {
-          "game": "Invincible VS",
-          "minutes": 10
         },
         {
           "game": "無双アビス",
@@ -269,10 +253,6 @@
           "minutes": 5
         },
         {
-          "game": "WTF",
-          "minutes": 4
-        },
-        {
           "game": "The Sushi Spinnery",
           "minutes": 2
         },
@@ -282,10 +262,6 @@
         },
         {
           "game": "Guilty Gear -Strive-",
-          "minutes": 1
-        },
-        {
-          "game": "Ultra Fight Da! Kyanta 2",
           "minutes": 1
         },
         {
@@ -1487,37 +1463,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-27",
-      "items": [
-        {
-          "game": "DNF DUEL",
-          "minutes": 120
-        },
-        {
-          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-          "minutes": 107
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 39
-        },
-        {
-          "game": "StarWard",
-          "minutes": 21
-        },
-        {
-          "game": "Zenless Zone Zero",
-          "minutes": 16
-        },
-        {
-          "game": "Million Arthur: Arcana Blood",
-          "minutes": 7
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-11-28",
       "end_date": "2026-11-28",
       "items": [
@@ -1662,15 +1607,26 @@
       "items": [
         {
           "game": "Sakura Arms: Radiant Duels",
-          "minutes": 142
+          "minutes": 383
+        },
+        {
+          "game": "DNF DUEL",
+          "minutes": 231
         },
         {
           "game": "Duet Night Abyss",
           "minutes": 20
-        },
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "items": [
         {
           "game": "DNF DUEL",
-          "minutes": 10
+          "minutes": 131
         }
       ]
     }
