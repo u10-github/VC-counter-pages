@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:00:00+09:00",
+  "generated_at": "2026-12-06T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,7 +14,7 @@
       "items": [
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 6376
+          "minutes": 5916
         },
         {
           "game": "Guilty Gear: Strive",
@@ -22,19 +22,19 @@
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 3536
+          "minutes": 3377
         },
         {
           "game": "DNF Duel",
-          "minutes": 1897
+          "minutes": 1814
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 1722
+          "minutes": 1628
         },
         {
           "game": "Strinova",
-          "minutes": 1477
+          "minutes": 1451
         },
         {
           "game": "Dead by Daylight",
@@ -57,10 +57,6 @@
           "minutes": 439
         },
         {
-          "game": "Neverness to Everness",
-          "minutes": 398
-        },
-        {
           "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
           "minutes": 382
         },
@@ -70,6 +66,10 @@
         },
         {
           "game": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
+          "minutes": 329
+        },
+        {
+          "game": "Neverness to Everness",
           "minutes": 329
         },
         {
@@ -145,10 +145,6 @@
           "minutes": 49
         },
         {
-          "game": "GRADIUS ORIGINS",
-          "minutes": 47
-        },
-        {
           "game": "Far Cry® 4",
           "minutes": 37
         },
@@ -157,16 +153,16 @@
           "minutes": 33
         },
         {
+          "game": "GRADIUS ORIGINS",
+          "minutes": 30
+        },
+        {
           "game": "DOOM",
           "minutes": 29
         },
         {
           "game": "Street Fighter 6",
           "minutes": 29
-        },
-        {
-          "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 26
         },
         {
           "game": "Fatal Fury: City of the Wolves",
@@ -179,6 +175,10 @@
         {
           "game": "NARAKA: BLADEPOINT",
           "minutes": 24
+        },
+        {
+          "game": "ARKNIGHTS: ENDFIELD",
+          "minutes": 22
         },
         {
           "game": "Vampire Survivors",
@@ -1451,41 +1451,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "items": [
-        {
-          "game": "DNF DUEL",
-          "minutes": 522
-        },
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 372
-        },
-        {
-          "game": "StarWard",
-          "minutes": 69
-        },
-        {
-          "game": "Million Arthur: Arcana Blood",
-          "minutes": 67
-        },
-        {
-          "game": "Street Fighter 6",
-          "minutes": 57
-        },
-        {
-          "game": "Fatal Fury: City of the Wolves",
-          "minutes": 18
-        },
-        {
-          "game": "Strinova",
-          "minutes": 3
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-11-30",
       "end_date": "2026-11-30",
       "items": [
@@ -1617,16 +1582,43 @@
       "end_date": "2026-12-05",
       "items": [
         {
-          "game": "DNF DUEL",
-          "minutes": 120
+          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+          "minutes": 497
         },
         {
           "game": "Sakura Arms: Radiant Duels",
-          "minutes": 120
+          "minutes": 486
         },
         {
-          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 76
+          "game": "DNF DUEL",
+          "minutes": 371
+        },
+        {
+          "game": "BlazBlue: Continuum Shift Extend",
+          "minutes": 215
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 50
+        },
+        {
+          "game": "Guilty Gear Xrd: Rev 2",
+          "minutes": 16
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "items": [
+        {
+          "game": "DNF DUEL",
+          "minutes": 180
+        },
+        {
+          "game": "BlazBlue: Continuum Shift Extend",
+          "minutes": 60
         }
       ]
     }
