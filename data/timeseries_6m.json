@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:00:00+09:00",
+  "generated_at": "2026-12-10T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,27 +14,27 @@
       "items": [
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 4959
+          "minutes": 4695
         },
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 4531
+          "minutes": 4311
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 2463
-        },
-        {
-          "game": "DNF Duel",
-          "minutes": 1430
+          "minutes": 1954
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
           "minutes": 1389
         },
         {
+          "game": "DNF Duel",
+          "minutes": 1294
+        },
+        {
           "game": "Strinova",
-          "minutes": 1133
+          "minutes": 1094
         },
         {
           "game": "Dead by Daylight",
@@ -53,10 +53,6 @@
           "minutes": 471
         },
         {
-          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 439
-        },
-        {
           "game": "MELTY BLOOD: TYPE LUMINA",
           "minutes": 362
         },
@@ -73,6 +69,10 @@
           "minutes": 264
         },
         {
+          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+          "minutes": 218
+        },
+        {
           "game": "BlazBlue: Cross Tag Battle",
           "minutes": 192
         },
@@ -81,12 +81,12 @@
           "minutes": 187
         },
         {
-          "game": "StarWard",
-          "minutes": 137
-        },
-        {
           "game": "TETR.IO",
           "minutes": 128
+        },
+        {
+          "game": "StarWard",
+          "minutes": 123
         },
         {
           "game": "棋桜",
@@ -117,10 +117,6 @@
           "minutes": 65
         },
         {
-          "game": "MTGA",
-          "minutes": 60
-        },
-        {
           "game": "The Rumble Fish 2",
           "minutes": 51
         },
@@ -141,24 +137,12 @@
           "minutes": 33
         },
         {
-          "game": "Astral Party",
-          "minutes": 32
-        },
-        {
           "game": "GRADIUS ORIGINS",
           "minutes": 30
         },
         {
           "game": "DOOM",
           "minutes": 29
-        },
-        {
-          "game": "Street Fighter 6",
-          "minutes": 29
-        },
-        {
-          "game": "Fatal Fury: City of the Wolves",
-          "minutes": 26
         },
         {
           "game": "Touhou Danmaku Kagura: Phantasia Lost",
@@ -175,10 +159,6 @@
         {
           "game": "Vampire Survivors",
           "minutes": 19
-        },
-        {
-          "game": "Dragon Quest X: Inishie no Ryuu no Denshou Online",
-          "minutes": 18
         },
         {
           "game": "Last Command",
@@ -209,8 +189,8 @@
           "minutes": 7
         },
         {
-          "game": "Rivals of Aether",
-          "minutes": 6
+          "game": "Street Fighter 6",
+          "minutes": 7
         },
         {
           "game": "サンリオキャラクターズ スマッシュフェスタ！",
@@ -1455,25 +1435,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "items": [
-        {
-          "game": "Sakura Arms: Radiant Duels",
-          "minutes": 383
-        },
-        {
-          "game": "DNF DUEL",
-          "minutes": 231
-        },
-        {
-          "game": "Duet Night Abyss",
-          "minutes": 20
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-04",
       "end_date": "2026-12-04",
       "items": [
@@ -1662,15 +1623,50 @@
       "items": [
         {
           "game": "Sakura Arms: Radiant Duels",
-          "minutes": 143
+          "minutes": 228
         },
         {
           "game": "DNF DUEL",
-          "minutes": 68
+          "minutes": 87
+        },
+        {
+          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+          "minutes": 82
+        },
+        {
+          "game": "Marvel Tokon: Fighting Souls",
+          "minutes": 39
         },
         {
           "game": "Phantom Breaker: Omnia",
           "minutes": 18
+        },
+        {
+          "game": "Wuthering Waves",
+          "minutes": 6
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "items": [
+        {
+          "game": "Marvel Tokon: Fighting Souls",
+          "minutes": 96
+        },
+        {
+          "game": "Granblue Fantasy Versus: Rising",
+          "minutes": 28
+        },
+        {
+          "game": "DNF DUEL",
+          "minutes": 26
+        },
+        {
+          "game": "StarWard",
+          "minutes": 5
         }
       ]
     }
