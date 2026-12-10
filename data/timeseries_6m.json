@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:00:00+09:00",
+  "generated_at": "2026-12-11T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -13,16 +13,16 @@
       "end_date": "2026-06-30",
       "items": [
         {
-          "game": "Phantom Breaker: Omnia",
-          "minutes": 4695
+          "game": "Guilty Gear: Strive",
+          "minutes": 3979
         },
         {
-          "game": "Guilty Gear: Strive",
-          "minutes": 4311
+          "game": "Phantom Breaker: Omnia",
+          "minutes": 3800
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 1954
+          "minutes": 1539
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
@@ -30,19 +30,19 @@
         },
         {
           "game": "DNF Duel",
-          "minutes": 1294
-        },
-        {
-          "game": "Strinova",
-          "minutes": 1094
+          "minutes": 1053
         },
         {
           "game": "Dead by Daylight",
-          "minutes": 1092
+          "minutes": 997
+        },
+        {
+          "game": "Strinova",
+          "minutes": 955
         },
         {
           "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 690
+          "minutes": 669
         },
         {
           "game": "TEVI",
@@ -61,36 +61,24 @@
           "minutes": 329
         },
         {
-          "game": "Neverness to Everness",
-          "minutes": 273
-        },
-        {
-          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
-          "minutes": 264
-        },
-        {
           "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 218
+          "minutes": 204
         },
         {
           "game": "BlazBlue: Cross Tag Battle",
           "minutes": 192
         },
         {
-          "game": "Persona5: The Phantom X",
-          "minutes": 187
+          "game": "Neverness to Everness",
+          "minutes": 177
         },
         {
-          "game": "TETR.IO",
-          "minutes": 128
+          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
+          "minutes": 159
         },
         {
           "game": "StarWard",
           "minutes": 123
-        },
-        {
-          "game": "棋桜",
-          "minutes": 108
         },
         {
           "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
@@ -105,8 +93,8 @@
           "minutes": 97
         },
         {
-          "game": "FINAL FANTASY XIV ONLINE",
-          "minutes": 78
+          "game": "TETR.IO",
+          "minutes": 75
         },
         {
           "game": "Yu-Gi-Oh! Master Duel",
@@ -119,6 +107,10 @@
         {
           "game": "The Rumble Fish 2",
           "minutes": 51
+        },
+        {
+          "game": "Persona5: The Phantom X",
+          "minutes": 46
         },
         {
           "game": "ELDEN RING NIGHTREIGN",
@@ -137,10 +129,6 @@
           "minutes": 33
         },
         {
-          "game": "GRADIUS ORIGINS",
-          "minutes": 30
-        },
-        {
           "game": "DOOM",
           "minutes": 29
         },
@@ -153,20 +141,12 @@
           "minutes": 24
         },
         {
-          "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 22
-        },
-        {
           "game": "Vampire Survivors",
           "minutes": 19
         },
         {
           "game": "Last Command",
           "minutes": 18
-        },
-        {
-          "game": "Guilty Gear Xrd: Revelator",
-          "minutes": 17
         },
         {
           "game": "Overwatch",
@@ -178,10 +158,6 @@
         },
         {
           "game": "Bleach: Rebirth of Souls",
-          "minutes": 9
-        },
-        {
-          "game": "Shadowverse: Worlds Beyond",
           "minutes": 9
         },
         {
@@ -207,6 +183,10 @@
         {
           "game": "The Sushi Spinnery",
           "minutes": 2
+        },
+        {
+          "game": "ARKNIGHTS: ENDFIELD",
+          "minutes": 1
         },
         {
           "game": "BlazBlue: Central Fiction",
@@ -1435,33 +1415,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "items": [
-        {
-          "game": "DNF DUEL",
-          "minutes": 408
-        },
-        {
-          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 155
-        },
-        {
-          "game": "Sakura Arms: Radiant Duels",
-          "minutes": 105
-        },
-        {
-          "game": "Phantom Breaker: Omnia",
-          "minutes": 60
-        },
-        {
-          "game": "WITCH ON THE HOLY NIGHT",
-          "minutes": 24
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
       "items": [
@@ -1657,16 +1610,75 @@
           "minutes": 96
         },
         {
+          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+          "minutes": 66
+        },
+        {
+          "game": "In Falsus",
+          "minutes": 49
+        },
+        {
+          "game": "DNF DUEL",
+          "minutes": 46
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 38
+        },
+        {
+          "game": "StarWard",
+          "minutes": 29
+        },
+        {
+          "game": "Granblue Fantasy Versus: Rising",
+          "minutes": 28
+        },
+        {
+          "game": "Strinova",
+          "minutes": 26
+        },
+        {
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 18
+        },
+        {
+          "game": "Magic The Gathering Arena",
+          "minutes": 16
+        },
+        {
+          "game": "Wuthering Waves",
+          "minutes": 7
+        },
+        {
+          "game": "Shadowverse: Worlds Beyond",
+          "minutes": 6
+        },
+        {
+          "game": "MTGA",
+          "minutes": 1
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "items": [
+        {
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 63
+        },
+        {
+          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+          "minutes": 39
+        },
+        {
           "game": "Granblue Fantasy Versus: Rising",
           "minutes": 28
         },
         {
           "game": "DNF DUEL",
-          "minutes": 26
-        },
-        {
-          "game": "StarWard",
-          "minutes": 5
+          "minutes": 3
         }
       ]
     }
