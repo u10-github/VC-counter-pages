@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:00:00+09:00",
+  "generated_at": "2026-12-12T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,31 +14,31 @@
       "items": [
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 3979
+          "minutes": 3891
         },
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 3800
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 1539
+          "minutes": 3297
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
           "minutes": 1389
         },
         {
+          "game": "Wuthering Waves",
+          "minutes": 1193
+        },
+        {
           "game": "DNF Duel",
           "minutes": 1053
         },
         {
-          "game": "Dead by Daylight",
-          "minutes": 997
-        },
-        {
           "game": "Strinova",
           "minutes": 955
+        },
+        {
+          "game": "Dead by Daylight",
+          "minutes": 862
         },
         {
           "game": "Granblue Fantasy Versus: Rising",
@@ -78,7 +78,7 @@
         },
         {
           "game": "StarWard",
-          "minutes": 123
+          "minutes": 110
         },
         {
           "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
@@ -1415,37 +1415,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "items": [
-        {
-          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 497
-        },
-        {
-          "game": "Sakura Arms: Radiant Duels",
-          "minutes": 486
-        },
-        {
-          "game": "DNF DUEL",
-          "minutes": 371
-        },
-        {
-          "game": "BlazBlue: Continuum Shift Extend",
-          "minutes": 215
-        },
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 50
-        },
-        {
-          "game": "Guilty Gear Xrd: Rev 2",
-          "minutes": 16
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
       "items": [
@@ -1666,7 +1635,19 @@
       "items": [
         {
           "game": "FINAL FANTASY XIV ONLINE",
-          "minutes": 63
+          "minutes": 178
+        },
+        {
+          "game": "DNF DUEL",
+          "minutes": 162
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 102
+        },
+        {
+          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
+          "minutes": 60
         },
         {
           "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
@@ -1677,8 +1658,35 @@
           "minutes": 28
         },
         {
+          "game": "BlazBlue: Continuum Shift Extend",
+          "minutes": 11
+        },
+        {
+          "game": "StarWard",
+          "minutes": 4
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "items": [
+        {
           "game": "DNF DUEL",
-          "minutes": 3
+          "minutes": 223
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 25
+        },
+        {
+          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
+          "minutes": 11
+        },
+        {
+          "game": "PUKEY GODDESS SHOT TRICK",
+          "minutes": 1
         }
       ]
     }
