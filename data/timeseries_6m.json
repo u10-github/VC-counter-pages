@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:00:00+09:00",
+  "generated_at": "2026-12-13T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,23 +14,23 @@
       "items": [
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 3891
+          "minutes": 3143
         },
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 3297
-        },
-        {
-          "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 1389
+          "minutes": 2858
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 1193
+          "minutes": 1144
+        },
+        {
+          "game": "Sakura Arms ~Radiant Duels~ Demo",
+          "minutes": 1123
         },
         {
           "game": "DNF Duel",
-          "minutes": 1053
+          "minutes": 995
         },
         {
           "game": "Strinova",
@@ -38,11 +38,11 @@
         },
         {
           "game": "Dead by Daylight",
-          "minutes": 862
+          "minutes": 827
         },
         {
           "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 669
+          "minutes": 599
         },
         {
           "game": "TEVI",
@@ -125,10 +125,6 @@
           "minutes": 36
         },
         {
-          "game": "Rhythm Doctor",
-          "minutes": 33
-        },
-        {
           "game": "DOOM",
           "minutes": 29
         },
@@ -137,15 +133,15 @@
           "minutes": 26
         },
         {
-          "game": "NARAKA: BLADEPOINT",
-          "minutes": 24
-        },
-        {
           "game": "Vampire Survivors",
           "minutes": 19
         },
         {
           "game": "Last Command",
+          "minutes": 18
+        },
+        {
+          "game": "Rhythm Doctor",
           "minutes": 18
         },
         {
@@ -1415,65 +1411,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "items": [
-        {
-          "game": "DNF DUEL",
-          "minutes": 813
-        },
-        {
-          "game": "Sakura Arms: Radiant Duels",
-          "minutes": 359
-        },
-        {
-          "game": "StarWard",
-          "minutes": 178
-        },
-        {
-          "game": "BlazBlue: Continuum Shift Extend",
-          "minutes": 176
-        },
-        {
-          "game": "Street Fighter 6",
-          "minutes": 118
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 112
-        },
-        {
-          "game": "Million Arthur: Arcana Blood",
-          "minutes": 48
-        },
-        {
-          "game": "Phantom Breaker: Omnia",
-          "minutes": 38
-        },
-        {
-          "game": "Magic: The Gathering Arena",
-          "minutes": 36
-        },
-        {
-          "game": "Yu-Gi-Oh! Master Duel",
-          "minutes": 31
-        },
-        {
-          "game": "TETR.IO",
-          "minutes": 18
-        },
-        {
-          "game": "Tetris: The Grand Master 4 - Absolute Eye",
-          "minutes": 11
-        },
-        {
-          "game": "Strinova",
-          "minutes": 1
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-07",
       "end_date": "2026-12-07",
       "items": [
@@ -1674,19 +1611,38 @@
       "items": [
         {
           "game": "DNF DUEL",
-          "minutes": 223
+          "minutes": 453
         },
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 25
+          "minutes": 119
         },
         {
           "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
-          "minutes": 11
+          "minutes": 59
+        },
+        {
+          "game": "Strinova",
+          "minutes": 10
         },
         {
           "game": "PUKEY GODDESS SHOT TRICK",
           "minutes": 1
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "items": [
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 180
+        },
+        {
+          "game": "DNF DUEL",
+          "minutes": 58
         }
       ]
     }
