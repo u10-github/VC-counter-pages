@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:00:00+09:00",
+  "generated_at": "2026-12-14T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,7 +14,7 @@
       "items": [
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 3143
+          "minutes": 3011
         },
         {
           "game": "Phantom Breaker: Omnia",
@@ -26,19 +26,19 @@
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 1123
-        },
-        {
-          "game": "DNF Duel",
-          "minutes": 995
+          "minutes": 1086
         },
         {
           "game": "Strinova",
-          "minutes": 955
+          "minutes": 929
         },
         {
           "game": "Dead by Daylight",
-          "minutes": 827
+          "minutes": 778
+        },
+        {
+          "game": "DNF Duel",
+          "minutes": 677
         },
         {
           "game": "Granblue Fantasy Versus: Rising",
@@ -46,7 +46,7 @@
         },
         {
           "game": "TEVI",
-          "minutes": 592
+          "minutes": 537
         },
         {
           "game": "BlazBlue Centralfiction",
@@ -87,10 +87,6 @@
         {
           "game": "DJMAX RESPECT V",
           "minutes": 98
-        },
-        {
-          "game": "MapleStory",
-          "minutes": 97
         },
         {
           "game": "TETR.IO",
@@ -1410,33 +1406,101 @@
       ]
     },
     {
-      "bucket_type": "day",
+      "bucket_type": "week",
       "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
+      "end_date": "2026-12-13",
       "items": [
         {
+          "game": "DNF DUEL",
+          "minutes": 1368
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 1093
+        },
+        {
           "game": "Sakura Arms: Radiant Duels",
-          "minutes": 294
+          "minutes": 1073
         },
         {
           "game": "Yu-Gi-Oh! Master Duel",
           "minutes": 243
         },
         {
-          "game": "Guilty Gear: Strive",
-          "minutes": 239
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 196
         },
         {
-          "game": "DNF DUEL",
-          "minutes": 174
+          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
+          "minutes": 187
         },
         {
-          "game": "StarWard",
-          "minutes": 35
+          "game": "Marvel Tokon: Fighting Souls",
+          "minutes": 135
+        },
+        {
+          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
+          "minutes": 119
         },
         {
           "game": "In Falsus",
-          "minutes": 24
+          "minutes": 73
+        },
+        {
+          "game": "Arknights: Endfield",
+          "minutes": 72
+        },
+        {
+          "game": "StarWard",
+          "minutes": 68
+        },
+        {
+          "game": "Granblue Fantasy Versus: Rising",
+          "minutes": 56
+        },
+        {
+          "game": "Strinova",
+          "minutes": 36
+        },
+        {
+          "game": "Wuthering Waves",
+          "minutes": 32
+        },
+        {
+          "game": "BlazBlue Centralfiction",
+          "minutes": 31
+        },
+        {
+          "game": "theHunter: Call of the Wild",
+          "minutes": 30
+        },
+        {
+          "game": "Phantom Breaker: Omnia",
+          "minutes": 18
+        },
+        {
+          "game": "Magic The Gathering Arena",
+          "minutes": 16
+        },
+        {
+          "game": "BlazBlue: Continuum Shift Extend",
+          "minutes": 11
+        },
+        {
+          "game": "Shadowverse: Worlds Beyond",
+          "minutes": 6
+        },
+        {
+          "game": "MTGA",
+          "minutes": 1
+        },
+        {
+          "game": "Magic: The Gathering Arena",
+          "minutes": 1
+        },
+        {
+          "game": "PUKEY GODDESS SHOT TRICK",
+          "minutes": 1
         }
       ]
     },
@@ -1638,11 +1702,26 @@
       "items": [
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 180
+          "minutes": 377
         },
         {
           "game": "DNF DUEL",
-          "minutes": 58
+          "minutes": 228
+        },
+        {
+          "game": "BlazBlue Centralfiction",
+          "minutes": 31
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "items": [
+        {
+          "game": "DNF DUEL",
+          "minutes": 166
         }
       ]
     }
