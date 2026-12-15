@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:00:00+09:00",
+  "generated_at": "2026-12-16T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,11 +14,11 @@
       "items": [
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 2964
+          "minutes": 2898
         },
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 2615
+          "minutes": 2423
         },
         {
           "game": "Wuthering Waves",
@@ -30,11 +30,11 @@
         },
         {
           "game": "Strinova",
-          "minutes": 923
+          "minutes": 857
         },
         {
           "game": "Dead by Daylight",
-          "minutes": 755
+          "minutes": 713
         },
         {
           "game": "DNF Duel",
@@ -42,7 +42,7 @@
         },
         {
           "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 594
+          "minutes": 560
         },
         {
           "game": "TEVI",
@@ -62,7 +62,7 @@
         },
         {
           "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 204
+          "minutes": 194
         },
         {
           "game": "BlazBlue: Cross Tag Battle",
@@ -70,7 +70,7 @@
         },
         {
           "game": "Neverness to Everness",
-          "minutes": 177
+          "minutes": 173
         },
         {
           "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
@@ -142,7 +142,7 @@
         },
         {
           "game": "Overwatch",
-          "minutes": 14
+          "minutes": 11
         },
         {
           "game": "無双アビス",
@@ -1415,37 +1415,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "items": [
-        {
-          "game": "Sakura Arms: Radiant Duels",
-          "minutes": 228
-        },
-        {
-          "game": "DNF DUEL",
-          "minutes": 87
-        },
-        {
-          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-          "minutes": 82
-        },
-        {
-          "game": "Marvel Tokon: Fighting Souls",
-          "minutes": 39
-        },
-        {
-          "game": "Phantom Breaker: Omnia",
-          "minutes": 18
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 6
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-10",
       "end_date": "2026-12-10",
       "items": [
@@ -1607,7 +1576,59 @@
       "bucket_type": "day",
       "start_date": "2026-12-15",
       "end_date": "2026-12-15",
-      "items": []
+      "items": [
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 191
+        },
+        {
+          "game": "GUILTY GEAR -STRIVE-",
+          "minutes": 180
+        },
+        {
+          "game": "DNF DUEL",
+          "minutes": 112
+        },
+        {
+          "game": "Dragon Blaze",
+          "minutes": 88
+        },
+        {
+          "game": "StarWard",
+          "minutes": 34
+        },
+        {
+          "game": "Strinova",
+          "minutes": 34
+        },
+        {
+          "game": "Granblue Fantasy Versus: Rising",
+          "minutes": 17
+        },
+        {
+          "game": "Silver Palace",
+          "minutes": 14
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "items": [
+        {
+          "game": "DNF DUEL",
+          "minutes": 91
+        },
+        {
+          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
+          "minutes": 30
+        },
+        {
+          "game": "Silver Palace",
+          "minutes": 26
+        }
+      ]
     }
   ]
 }
