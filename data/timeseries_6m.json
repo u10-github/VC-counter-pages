@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:00:00+09:00",
+  "generated_at": "2026-12-17T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,19 +14,19 @@
       "items": [
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 2898
+          "minutes": 2768
         },
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 2423
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 1144
+          "minutes": 2156
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
           "minutes": 1086
+        },
+        {
+          "game": "Wuthering Waves",
+          "minutes": 1073
         },
         {
           "game": "Strinova",
@@ -45,24 +45,16 @@
           "minutes": 560
         },
         {
-          "game": "TEVI",
-          "minutes": 537
-        },
-        {
           "game": "BlazBlue Centralfiction",
           "minutes": 471
         },
         {
+          "game": "TEVI",
+          "minutes": 407
+        },
+        {
           "game": "MELTY BLOOD: TYPE LUMINA",
           "minutes": 362
-        },
-        {
-          "game": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
-          "minutes": 329
-        },
-        {
-          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 194
         },
         {
           "game": "BlazBlue: Cross Tag Battle",
@@ -77,12 +69,20 @@
           "minutes": 159
         },
         {
+          "game": "Arcana Heart 3 LOVEMAX SIXSTARS!!!!!! XTEND",
+          "minutes": 142
+        },
+        {
           "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
           "minutes": 106
         },
         {
           "game": "DJMAX RESPECT V",
           "minutes": 98
+        },
+        {
+          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+          "minutes": 91
         },
         {
           "game": "StarWard",
@@ -1415,65 +1415,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "items": [
-        {
-          "game": "Marvel Tokon: Fighting Souls",
-          "minutes": 96
-        },
-        {
-          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-          "minutes": 66
-        },
-        {
-          "game": "In Falsus",
-          "minutes": 49
-        },
-        {
-          "game": "DNF DUEL",
-          "minutes": 46
-        },
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 38
-        },
-        {
-          "game": "StarWard",
-          "minutes": 29
-        },
-        {
-          "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 28
-        },
-        {
-          "game": "Strinova",
-          "minutes": 26
-        },
-        {
-          "game": "FINAL FANTASY XIV ONLINE",
-          "minutes": 18
-        },
-        {
-          "game": "Magic The Gathering Arena",
-          "minutes": 16
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 7
-        },
-        {
-          "game": "Shadowverse: Worlds Beyond",
-          "minutes": 6
-        },
-        {
-          "game": "MTGA",
-          "minutes": 1
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
       "items": [
@@ -1618,17 +1559,43 @@
       "items": [
         {
           "game": "DNF DUEL",
-          "minutes": 91
+          "minutes": 191
         },
         {
           "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
-          "minutes": 30
+          "minutes": 163
+        },
+        {
+          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+          "minutes": 103
         },
         {
           "game": "Silver Palace",
           "minutes": 26
+        },
+        {
+          "game": "Yet Another Zombie Survivors",
+          "minutes": 20
+        },
+        {
+          "game": "GOD FORSAKEN",
+          "minutes": 17
+        },
+        {
+          "game": "Strinova",
+          "minutes": 10
+        },
+        {
+          "game": "StarWard",
+          "minutes": 2
         }
       ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "items": []
     }
   ]
 }
