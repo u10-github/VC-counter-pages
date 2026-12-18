@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:00:00+09:00",
+  "generated_at": "2026-12-19T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,31 +14,31 @@
       "items": [
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 2153
+          "minutes": 1923
         },
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 1932
-        },
-        {
-          "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 805
+          "minutes": 1898
         },
         {
           "game": "Wuthering Waves",
           "minutes": 779
         },
         {
-          "game": "Strinova",
-          "minutes": 672
+          "game": "Sakura Arms ~Radiant Duels~ Demo",
+          "minutes": 725
         },
         {
-          "game": "Dead by Daylight",
-          "minutes": 647
+          "game": "Strinova",
+          "minutes": 657
         },
         {
           "game": "DNF Duel",
           "minutes": 602
+        },
+        {
+          "game": "Dead by Daylight",
+          "minutes": 600
         },
         {
           "game": "Granblue Fantasy Versus: Rising",
@@ -62,11 +62,7 @@
         },
         {
           "game": "Neverness to Everness",
-          "minutes": 133
-        },
-        {
-          "game": "MELTY BLOOD: TYPE LUMINA",
-          "minutes": 115
+          "minutes": 128
         },
         {
           "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
@@ -74,7 +70,7 @@
         },
         {
           "game": "DJMAX RESPECT V",
-          "minutes": 98
+          "minutes": 79
         },
         {
           "game": "TETR.IO",
@@ -89,7 +85,7 @@
           "minutes": 73
         },
         {
-          "game": "Kiou",
+          "game": "MELTY BLOOD: TYPE LUMINA",
           "minutes": 65
         },
         {
@@ -105,6 +101,10 @@
           "minutes": 45
         },
         {
+          "game": "Kiou",
+          "minutes": 43
+        },
+        {
           "game": "Far Cry® 4",
           "minutes": 37
         },
@@ -113,23 +113,11 @@
           "minutes": 36
         },
         {
-          "game": "StarWard",
-          "minutes": 34
-        },
-        {
-          "game": "DOOM",
-          "minutes": 29
-        },
-        {
           "game": "Vampire Survivors",
           "minutes": 19
         },
         {
           "game": "Last Command",
-          "minutes": 18
-        },
-        {
-          "game": "Rhythm Doctor",
           "minutes": 18
         },
         {
@@ -145,7 +133,15 @@
           "minutes": 9
         },
         {
+          "game": "DOOM",
+          "minutes": 8
+        },
+        {
           "game": "Arknights Endfield",
+          "minutes": 7
+        },
+        {
+          "game": "StarWard",
           "minutes": 7
         },
         {
@@ -1407,33 +1403,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "items": [
-        {
-          "game": "DNF DUEL",
-          "minutes": 453
-        },
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 119
-        },
-        {
-          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
-          "minutes": 59
-        },
-        {
-          "game": "Strinova",
-          "minutes": 10
-        },
-        {
-          "game": "PUKEY GODDESS SHOT TRICK",
-          "minutes": 1
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
       "items": [
@@ -1570,7 +1539,46 @@
       "items": [
         {
           "game": "DNF DUEL",
-          "minutes": 113
+          "minutes": 243
+        },
+        {
+          "game": "Strinova",
+          "minutes": 51
+        },
+        {
+          "game": "Brief Karate Foolish",
+          "minutes": 32
+        },
+        {
+          "game": "Raiden NOVA",
+          "minutes": 4
+        },
+        {
+          "game": "StarWard",
+          "minutes": 2
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "items": [
+        {
+          "game": "DNF DUEL",
+          "minutes": 162
+        },
+        {
+          "game": "BlazBlue: Continuum Shift Extend",
+          "minutes": 23
+        },
+        {
+          "game": "BlazBlue Centralfiction",
+          "minutes": 18
+        },
+        {
+          "game": "Strinova",
+          "minutes": 18
         }
       ]
     }
