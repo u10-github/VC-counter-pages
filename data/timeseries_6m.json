@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:00:00+09:00",
+  "generated_at": "2026-12-20T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,51 +14,47 @@
       "items": [
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 1923
+          "minutes": 1442
         },
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 1898
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 779
-        },
-        {
-          "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 725
-        },
-        {
-          "game": "Strinova",
-          "minutes": 657
-        },
-        {
-          "game": "DNF Duel",
-          "minutes": 602
+          "minutes": 1097
         },
         {
           "game": "Dead by Daylight",
           "minutes": 600
         },
         {
-          "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 506
+          "game": "DNF Duel",
+          "minutes": 586
+        },
+        {
+          "game": "Wuthering Waves",
+          "minutes": 586
+        },
+        {
+          "game": "Sakura Arms ~Radiant Duels~ Demo",
+          "minutes": 472
         },
         {
           "game": "BlazBlue Centralfiction",
           "minutes": 471
         },
         {
+          "game": "Strinova",
+          "minutes": 446
+        },
+        {
           "game": "TEVI",
           "minutes": 407
         },
         {
-          "game": "BlazBlue: Cross Tag Battle",
-          "minutes": 192
+          "game": "Granblue Fantasy Versus: Rising",
+          "minutes": 287
         },
         {
-          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
-          "minutes": 159
+          "game": "BlazBlue: Cross Tag Battle",
+          "minutes": 192
         },
         {
           "game": "Neverness to Everness",
@@ -69,24 +65,16 @@
           "minutes": 106
         },
         {
-          "game": "DJMAX RESPECT V",
-          "minutes": 79
+          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
+          "minutes": 94
         },
         {
           "game": "TETR.IO",
           "minutes": 75
         },
         {
-          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 75
-        },
-        {
           "game": "Yu-Gi-Oh! Master Duel",
           "minutes": 73
-        },
-        {
-          "game": "MELTY BLOOD: TYPE LUMINA",
-          "minutes": 65
         },
         {
           "game": "The Rumble Fish 2",
@@ -105,10 +93,6 @@
           "minutes": 43
         },
         {
-          "game": "Far Cry® 4",
-          "minutes": 37
-        },
-        {
           "game": "ゼンレスゾーンゼロ",
           "minutes": 36
         },
@@ -121,6 +105,10 @@
           "minutes": 18
         },
         {
+          "game": "MELTY BLOOD: TYPE LUMINA",
+          "minutes": 17
+        },
+        {
           "game": "Overwatch",
           "minutes": 11
         },
@@ -131,10 +119,6 @@
         {
           "game": "Bleach: Rebirth of Souls",
           "minutes": 9
-        },
-        {
-          "game": "DOOM",
-          "minutes": 8
         },
         {
           "game": "Arknights Endfield",
@@ -170,10 +154,6 @@
         },
         {
           "game": "BlazBlue: Central Fiction",
-          "minutes": 1
-        },
-        {
-          "game": "Guilty Gear -Strive-",
           "minutes": 1
         },
         {
@@ -1403,25 +1383,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "items": [
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 377
-        },
-        {
-          "game": "DNF DUEL",
-          "minutes": 228
-        },
-        {
-          "game": "BlazBlue Centralfiction",
-          "minutes": 31
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-14",
       "end_date": "2026-12-14",
       "items": [
@@ -1565,12 +1526,32 @@
       "end_date": "2026-12-19",
       "items": [
         {
-          "game": "DNF DUEL",
-          "minutes": 162
+          "game": "BlazBlue: Continuum Shift Extend",
+          "minutes": 201
         },
         {
-          "game": "BlazBlue: Continuum Shift Extend",
-          "minutes": 23
+          "game": "Silver Palace",
+          "minutes": 195
+        },
+        {
+          "game": "DNF DUEL",
+          "minutes": 170
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 96
+        },
+        {
+          "game": "Brief Karate Foolish",
+          "minutes": 78
+        },
+        {
+          "game": "Sakura Arms: Radiant Duels",
+          "minutes": 45
+        },
+        {
+          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+          "minutes": 20
         },
         {
           "game": "BlazBlue Centralfiction",
@@ -1579,6 +1560,25 @@
         {
           "game": "Strinova",
           "minutes": 18
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "items": [
+        {
+          "game": "DNF Duel",
+          "minutes": 17
+        },
+        {
+          "game": "Sakura Arms: Radiant Duels",
+          "minutes": 9
+        },
+        {
+          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+          "minutes": 8
         }
       ]
     }
