@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:00:00+09:00",
+  "generated_at": "2026-12-21T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,27 +14,19 @@
       "items": [
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 1442
+          "minutes": 1182
         },
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 1097
+          "minutes": 1073
         },
         {
           "game": "Dead by Daylight",
-          "minutes": 600
-        },
-        {
-          "game": "DNF Duel",
-          "minutes": 586
+          "minutes": 557
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 586
-        },
-        {
-          "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 472
+          "minutes": 495
         },
         {
           "game": "BlazBlue Centralfiction",
@@ -42,15 +34,19 @@
         },
         {
           "game": "Strinova",
-          "minutes": 446
+          "minutes": 417
         },
         {
           "game": "TEVI",
           "minutes": 407
         },
         {
-          "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 287
+          "game": "DNF Duel",
+          "minutes": 356
+        },
+        {
+          "game": "Sakura Arms ~Radiant Duels~ Demo",
+          "minutes": 281
         },
         {
           "game": "BlazBlue: Cross Tag Battle",
@@ -71,10 +67,6 @@
         {
           "game": "TETR.IO",
           "minutes": 75
-        },
-        {
-          "game": "Yu-Gi-Oh! Master Duel",
-          "minutes": 73
         },
         {
           "game": "The Rumble Fish 2",
@@ -107,6 +99,10 @@
         {
           "game": "MELTY BLOOD: TYPE LUMINA",
           "minutes": 17
+        },
+        {
+          "game": "Yu-Gi-Oh! Master Duel",
+          "minutes": 14
         },
         {
           "game": "Overwatch",
@@ -1382,17 +1378,85 @@
       ]
     },
     {
-      "bucket_type": "day",
+      "bucket_type": "week",
       "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
+      "end_date": "2026-12-20",
       "items": [
         {
           "game": "DNF DUEL",
-          "minutes": 240
+          "minutes": 1251
+        },
+        {
+          "game": "Silver Palace",
+          "minutes": 516
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 515
+        },
+        {
+          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+          "minutes": 265
         },
         {
           "game": "Sakura Arms: Radiant Duels",
-          "minutes": 63
+          "minutes": 209
+        },
+        {
+          "game": "BlazBlue: Continuum Shift Extend",
+          "minutes": 201
+        },
+        {
+          "game": "GUILTY GEAR -STRIVE-",
+          "minutes": 180
+        },
+        {
+          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
+          "minutes": 163
+        },
+        {
+          "game": "DNF Duel",
+          "minutes": 135
+        },
+        {
+          "game": "Strinova",
+          "minutes": 126
+        },
+        {
+          "game": "Dragon Blaze",
+          "minutes": 118
+        },
+        {
+          "game": "StarWard",
+          "minutes": 113
+        },
+        {
+          "game": "Brief Karate Foolish",
+          "minutes": 110
+        },
+        {
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 83
+        },
+        {
+          "game": "Yet Another Zombie Survivors",
+          "minutes": 20
+        },
+        {
+          "game": "BlazBlue Centralfiction",
+          "minutes": 18
+        },
+        {
+          "game": "GOD FORSAKEN",
+          "minutes": 17
+        },
+        {
+          "game": "Granblue Fantasy Versus: Rising",
+          "minutes": 17
+        },
+        {
+          "game": "Raiden NOVA",
+          "minutes": 7
         }
       ]
     },
@@ -1569,16 +1633,51 @@
       "end_date": "2026-12-20",
       "items": [
         {
-          "game": "DNF Duel",
-          "minutes": 17
+          "game": "Silver Palace",
+          "minutes": 281
         },
         {
-          "game": "Sakura Arms: Radiant Duels",
-          "minutes": 9
+          "game": "Guilty Gear: Strive",
+          "minutes": 228
         },
         {
           "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 8
+          "minutes": 142
+        },
+        {
+          "game": "DNF Duel",
+          "minutes": 135
+        },
+        {
+          "game": "Sakura Arms: Radiant Duels",
+          "minutes": 101
+        },
+        {
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 83
+        },
+        {
+          "game": "StarWard",
+          "minutes": 68
+        },
+        {
+          "game": "Dragon Blaze",
+          "minutes": 30
+        },
+        {
+          "game": "Raiden NOVA",
+          "minutes": 3
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "items": [
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 33
         }
       ]
     }
