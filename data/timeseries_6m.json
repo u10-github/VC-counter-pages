@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:00:00+09:00",
+  "generated_at": "2026-12-23T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -13,48 +13,44 @@
       "end_date": "2026-06-30",
       "items": [
         {
-          "game": "Phantom Breaker: Omnia",
-          "minutes": 1129
-        },
-        {
           "game": "Guilty Gear: Strive",
-          "minutes": 1073
+          "minutes": 989
         },
         {
-          "game": "Dead by Daylight",
-          "minutes": 486
+          "game": "Phantom Breaker: Omnia",
+          "minutes": 987
         },
         {
           "game": "BlazBlue Centralfiction",
           "minutes": 471
         },
         {
+          "game": "Dead by Daylight",
+          "minutes": 441
+        },
+        {
           "game": "Wuthering Waves",
-          "minutes": 425
+          "minutes": 336
         },
         {
           "game": "Strinova",
-          "minutes": 417
-        },
-        {
-          "game": "TEVI",
-          "minutes": 274
+          "minutes": 282
         },
         {
           "game": "DNF Duel",
           "minutes": 210
         },
         {
-          "game": "BlazBlue: Cross Tag Battle",
-          "minutes": 192
-        },
-        {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 138
+          "minutes": 137
         },
         {
           "game": "Neverness to Everness",
           "minutes": 128
+        },
+        {
+          "game": "TEVI",
+          "minutes": 114
         },
         {
           "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
@@ -69,16 +65,16 @@
           "minutes": 75
         },
         {
+          "game": "BlazBlue: Cross Tag Battle",
+          "minutes": 62
+        },
+        {
           "game": "The Rumble Fish 2",
           "minutes": 51
         },
         {
           "game": "Persona5: The Phantom X",
           "minutes": 46
-        },
-        {
-          "game": "ELDEN RING NIGHTREIGN",
-          "minutes": 45
         },
         {
           "game": "Kiou",
@@ -95,10 +91,6 @@
         {
           "game": "Last Command",
           "minutes": 18
-        },
-        {
-          "game": "MELTY BLOOD: TYPE LUMINA",
-          "minutes": 17
         },
         {
           "game": "Overwatch",
@@ -1395,45 +1387,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "items": [
-        {
-          "game": "DNF DUEL",
-          "minutes": 191
-        },
-        {
-          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
-          "minutes": 163
-        },
-        {
-          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 103
-        },
-        {
-          "game": "Silver Palace",
-          "minutes": 26
-        },
-        {
-          "game": "Yet Another Zombie Survivors",
-          "minutes": 20
-        },
-        {
-          "game": "GOD FORSAKEN",
-          "minutes": 17
-        },
-        {
-          "game": "Strinova",
-          "minutes": 10
-        },
-        {
-          "game": "StarWard",
-          "minutes": 2
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-17",
       "end_date": "2026-12-17",
       "items": [
@@ -1586,7 +1539,26 @@
       "items": [
         {
           "game": "DNF Duel",
-          "minutes": 118
+          "minutes": 291
+        },
+        {
+          "game": "Wuthering Waves",
+          "minutes": 31
+        },
+        {
+          "game": "Strinova",
+          "minutes": 4
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "items": [
+        {
+          "game": "DNF Duel",
+          "minutes": 180
         }
       ]
     }
