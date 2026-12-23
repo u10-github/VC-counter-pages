@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:00:00+09:00",
+  "generated_at": "2026-12-24T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -13,12 +13,8 @@
       "end_date": "2026-06-30",
       "items": [
         {
-          "game": "Guilty Gear: Strive",
-          "minutes": 989
-        },
-        {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 987
+          "minutes": 478
         },
         {
           "game": "BlazBlue Centralfiction",
@@ -26,19 +22,19 @@
         },
         {
           "game": "Dead by Daylight",
-          "minutes": 441
+          "minutes": 375
         },
         {
-          "game": "Wuthering Waves",
-          "minutes": 336
+          "game": "Guilty Gear: Strive",
+          "minutes": 239
         },
         {
           "game": "Strinova",
-          "minutes": 282
+          "minutes": 184
         },
         {
-          "game": "DNF Duel",
-          "minutes": 210
+          "game": "Wuthering Waves",
+          "minutes": 151
         },
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
@@ -49,16 +45,12 @@
           "minutes": 128
         },
         {
-          "game": "TEVI",
-          "minutes": 114
-        },
-        {
-          "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
-          "minutes": 106
-        },
-        {
           "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
           "minutes": 94
+        },
+        {
+          "game": "DNF Duel",
+          "minutes": 89
         },
         {
           "game": "TETR.IO",
@@ -69,36 +61,16 @@
           "minutes": 62
         },
         {
-          "game": "The Rumble Fish 2",
-          "minutes": 51
-        },
-        {
           "game": "Persona5: The Phantom X",
           "minutes": 46
         },
         {
-          "game": "Kiou",
-          "minutes": 43
-        },
-        {
-          "game": "ゼンレスゾーンゼロ",
-          "minutes": 36
-        },
-        {
-          "game": "Vampire Survivors",
-          "minutes": 19
-        },
-        {
-          "game": "Last Command",
-          "minutes": 18
+          "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
+          "minutes": 14
         },
         {
           "game": "Overwatch",
           "minutes": 11
-        },
-        {
-          "game": "無双アビス",
-          "minutes": 10
         },
         {
           "game": "Bleach: Rebirth of Souls",
@@ -110,18 +82,6 @@
         },
         {
           "game": "Street Fighter 6",
-          "minutes": 7
-        },
-        {
-          "game": "サンリオキャラクターズ スマッシュフェスタ！",
-          "minutes": 6
-        },
-        {
-          "game": "Devil May Cry® HD Collection",
-          "minutes": 5
-        },
-        {
-          "game": "機動戦士ガンダム　バトルオペレーション２",
           "minutes": 5
         },
         {
@@ -138,10 +98,6 @@
         },
         {
           "game": "BlazBlue: Central Fiction",
-          "minutes": 1
-        },
-        {
-          "game": "Zenless Zone Zero",
           "minutes": 1
         }
       ]
@@ -1387,25 +1343,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "items": [
-        {
-          "game": "DNF DUEL",
-          "minutes": 295
-        },
-        {
-          "game": "Strinova",
-          "minutes": 13
-        },
-        {
-          "game": "StarWard",
-          "minutes": 7
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-18",
       "end_date": "2026-12-18",
       "items": [
@@ -1558,9 +1495,15 @@
       "items": [
         {
           "game": "DNF Duel",
-          "minutes": 180
+          "minutes": 310
         }
       ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "items": []
     }
   ]
 }
