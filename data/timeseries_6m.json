@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:00:00+09:00",
+  "generated_at": "2026-12-25T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,55 +14,39 @@
       "items": [
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 478
-        },
-        {
-          "game": "BlazBlue Centralfiction",
-          "minutes": 471
+          "minutes": 472
         },
         {
           "game": "Dead by Daylight",
-          "minutes": 375
-        },
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 239
+          "minutes": 220
         },
         {
           "game": "Strinova",
-          "minutes": 184
-        },
-        {
-          "game": "Wuthering Waves",
           "minutes": 151
         },
         {
-          "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 137
-        },
-        {
-          "game": "Neverness to Everness",
-          "minutes": 128
+          "game": "Guilty Gear: Strive",
+          "minutes": 150
         },
         {
           "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
           "minutes": 94
         },
         {
-          "game": "DNF Duel",
-          "minutes": 89
+          "game": "Sakura Arms ~Radiant Duels~ Demo",
+          "minutes": 56
         },
         {
-          "game": "TETR.IO",
-          "minutes": 75
-        },
-        {
-          "game": "BlazBlue: Cross Tag Battle",
-          "minutes": 62
+          "game": "Wuthering Waves",
+          "minutes": 24
         },
         {
           "game": "Persona5: The Phantom X",
-          "minutes": 46
+          "minutes": 19
+        },
+        {
+          "game": "Neverness to Everness",
+          "minutes": 15
         },
         {
           "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
@@ -73,32 +57,12 @@
           "minutes": 11
         },
         {
-          "game": "Bleach: Rebirth of Souls",
-          "minutes": 9
-        },
-        {
-          "game": "Arknights Endfield",
-          "minutes": 7
-        },
-        {
-          "game": "Street Fighter 6",
-          "minutes": 5
-        },
-        {
           "game": "StarWard",
           "minutes": 2
         },
         {
           "game": "The Sushi Spinnery",
           "minutes": 2
-        },
-        {
-          "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 1
-        },
-        {
-          "game": "BlazBlue: Central Fiction",
-          "minutes": 1
         }
       ]
     },
@@ -1343,33 +1307,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "items": [
-        {
-          "game": "DNF DUEL",
-          "minutes": 243
-        },
-        {
-          "game": "Strinova",
-          "minutes": 51
-        },
-        {
-          "game": "Brief Karate Foolish",
-          "minutes": 32
-        },
-        {
-          "game": "Raiden NOVA",
-          "minutes": 4
-        },
-        {
-          "game": "StarWard",
-          "minutes": 2
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-19",
       "end_date": "2026-12-19",
       "items": [
@@ -1503,6 +1440,21 @@
       "bucket_type": "day",
       "start_date": "2026-12-24",
       "end_date": "2026-12-24",
+      "items": [
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 28
+        },
+        {
+          "game": "Silver Palace",
+          "minutes": 28
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
       "items": []
     }
   ]
