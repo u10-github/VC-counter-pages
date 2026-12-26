@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:00:00+09:00",
+  "generated_at": "2026-12-27T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -7,57 +7,6 @@
     "monthly_until_days": 180
   },
   "buckets": [
-    {
-      "bucket_type": "month",
-      "start_date": "2026-06-01",
-      "end_date": "2026-06-30",
-      "items": [
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 150
-        },
-        {
-          "game": "Phantom Breaker: Omnia",
-          "minutes": 120
-        },
-        {
-          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
-          "minutes": 94
-        },
-        {
-          "game": "Strinova",
-          "minutes": 92
-        },
-        {
-          "game": "Dead by Daylight",
-          "minutes": 77
-        },
-        {
-          "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 56
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 15
-        },
-        {
-          "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
-          "minutes": 14
-        },
-        {
-          "game": "Overwatch",
-          "minutes": 11
-        },
-        {
-          "game": "StarWard",
-          "minutes": 2
-        },
-        {
-          "game": "The Sushi Spinnery",
-          "minutes": 2
-        }
-      ]
-    },
     {
       "bucket_type": "month",
       "start_date": "2026-07-01",
@@ -1299,49 +1248,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "items": [
-        {
-          "game": "Silver Palace",
-          "minutes": 281
-        },
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 228
-        },
-        {
-          "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
-          "minutes": 142
-        },
-        {
-          "game": "DNF Duel",
-          "minutes": 135
-        },
-        {
-          "game": "Sakura Arms: Radiant Duels",
-          "minutes": 101
-        },
-        {
-          "game": "FINAL FANTASY XIV ONLINE",
-          "minutes": 83
-        },
-        {
-          "game": "StarWard",
-          "minutes": 68
-        },
-        {
-          "game": "Dragon Blaze",
-          "minutes": 30
-        },
-        {
-          "game": "Raiden NOVA",
-          "minutes": 3
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-21",
       "end_date": "2026-12-21",
       "items": [
@@ -1422,7 +1328,70 @@
       "items": [
         {
           "game": "DNF Duel",
-          "minutes": 240
+          "minutes": 612
+        },
+        {
+          "game": "Granblue Fantasy Versus: Rising",
+          "minutes": 297
+        },
+        {
+          "game": "Wuthering Waves",
+          "minutes": 122
+        },
+        {
+          "game": "Silver Palace",
+          "minutes": 120
+        },
+        {
+          "game": "Power Rangers - Battle for The Grid",
+          "minutes": 53
+        },
+        {
+          "game": "Arknights: Endfield",
+          "minutes": 33
+        },
+        {
+          "game": "StarWard",
+          "minutes": 32
+        },
+        {
+          "game": "Magic The Gathering Arena",
+          "minutes": 22
+        },
+        {
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 15
+        },
+        {
+          "game": "Fatal Fury: City of the Wolves",
+          "minutes": 12
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 12
+        },
+        {
+          "game": "ARKNIGHTS: ENDFIELD",
+          "minutes": 1
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "items": [
+        {
+          "game": "Granblue Fantasy Versus: Rising",
+          "minutes": 181
+        },
+        {
+          "game": "DNF Duel",
+          "minutes": 109
+        },
+        {
+          "game": "Silver Palace",
+          "minutes": 25
         }
       ]
     }
