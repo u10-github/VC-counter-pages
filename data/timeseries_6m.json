@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:00:00+09:00",
+  "generated_at": "2026-12-28T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,7 +14,7 @@
       "items": [
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 3488
+          "minutes": 3392
         },
         {
           "game": "Wuthering Waves",
@@ -25,16 +25,16 @@
           "minutes": 2767
         },
         {
-          "game": "Strinova",
-          "minutes": 2582
-        },
-        {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 2529
+          "minutes": 2421
         },
         {
           "game": "Palworld",
           "minutes": 2324
+        },
+        {
+          "game": "Strinova",
+          "minutes": 2270
         },
         {
           "game": "DNF Duel",
@@ -61,10 +61,6 @@
           "minutes": 300
         },
         {
-          "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
-          "minutes": 287
-        },
-        {
           "game": "Arknights: Endfield",
           "minutes": 278
         },
@@ -87,6 +83,10 @@
         {
           "game": "ELDEN RING NIGHTREIGN",
           "minutes": 151
+        },
+        {
+          "game": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
+          "minutes": 143
         },
         {
           "game": "ARKNIGHTS: ENDFIELD",
@@ -137,10 +137,6 @@
           "minutes": 69
         },
         {
-          "game": "FINAL FANTASY XIV ONLINE",
-          "minutes": 67
-        },
-        {
           "game": "MEmu",
           "minutes": 65
         },
@@ -153,16 +149,16 @@
           "minutes": 54
         },
         {
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 52
+        },
+        {
           "game": "GODDESS OF VICTORY: NIKKE",
           "minutes": 44
         },
         {
           "game": "Granblue Fantasy Versus: Rising",
           "minutes": 42
-        },
-        {
-          "game": "Shadowverse: Worlds Beyond",
-          "minutes": 41
         },
         {
           "game": "Overwatch",
@@ -193,16 +189,20 @@
           "minutes": 12
         },
         {
-          "game": "Persona5: The Phantom X",
-          "minutes": 12
-        },
-        {
           "game": "NTE: Neverness to Everness",
           "minutes": 10
         },
         {
           "game": "Aimlabs",
           "minutes": 9
+        },
+        {
+          "game": "Persona5: The Phantom X",
+          "minutes": 7
+        },
+        {
+          "game": "Shadowverse: Worlds Beyond",
+          "minutes": 6
         },
         {
           "game": "Escape from Tarkov",
@@ -1247,17 +1247,61 @@
       ]
     },
     {
-      "bucket_type": "day",
+      "bucket_type": "week",
       "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
+      "end_date": "2026-12-27",
       "items": [
         {
           "game": "DNF Duel",
-          "minutes": 117
+          "minutes": 1857
+        },
+        {
+          "game": "Granblue Fantasy Versus: Rising",
+          "minutes": 615
+        },
+        {
+          "game": "Silver Palace",
+          "minutes": 249
+        },
+        {
+          "game": "Wuthering Waves",
+          "minutes": 153
         },
         {
           "game": "Guilty Gear: Strive",
+          "minutes": 73
+        },
+        {
+          "game": "StarWard",
+          "minutes": 72
+        },
+        {
+          "game": "Power Rangers - Battle for The Grid",
+          "minutes": 53
+        },
+        {
+          "game": "Arknights: Endfield",
           "minutes": 33
+        },
+        {
+          "game": "Magic The Gathering Arena",
+          "minutes": 22
+        },
+        {
+          "game": "Strinova",
+          "minutes": 19
+        },
+        {
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 15
+        },
+        {
+          "game": "Fatal Fury: City of the Wolves",
+          "minutes": 12
+        },
+        {
+          "game": "ARKNIGHTS: ENDFIELD",
+          "minutes": 1
         }
       ]
     },
@@ -1383,15 +1427,34 @@
       "items": [
         {
           "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 181
+          "minutes": 318
         },
         {
           "game": "DNF Duel",
-          "minutes": 109
+          "minutes": 314
         },
         {
           "game": "Silver Palace",
-          "minutes": 25
+          "minutes": 101
+        },
+        {
+          "game": "StarWard",
+          "minutes": 40
+        },
+        {
+          "game": "Strinova",
+          "minutes": 1
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-28",
+      "items": [
+        {
+          "game": "DNF Duel",
+          "minutes": 60
         }
       ]
     }
