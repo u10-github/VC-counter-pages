@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:00:00+09:00",
+  "generated_at": "2026-12-29T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -14,35 +14,35 @@
       "items": [
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 3392
+          "minutes": 3178
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 3250
+          "minutes": 3107
         },
         {
           "game": "MARVEL Tōkon: Fighting Souls OPEN BETA",
           "minutes": 2767
         },
         {
-          "game": "Phantom Breaker: Omnia",
-          "minutes": 2421
-        },
-        {
           "game": "Palworld",
           "minutes": 2324
         },
         {
-          "game": "Strinova",
-          "minutes": 2270
+          "game": "Phantom Breaker: Omnia",
+          "minutes": 2262
         },
         {
           "game": "DNF Duel",
           "minutes": 2249
         },
         {
+          "game": "Strinova",
+          "minutes": 2143
+        },
+        {
           "game": "Neverness to Everness",
-          "minutes": 744
+          "minutes": 727
         },
         {
           "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
@@ -90,7 +90,7 @@
         },
         {
           "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 140
+          "minutes": 139
         },
         {
           "game": "Dead by Daylight",
@@ -149,10 +149,6 @@
           "minutes": 54
         },
         {
-          "game": "FINAL FANTASY XIV ONLINE",
-          "minutes": 52
-        },
-        {
           "game": "GODDESS OF VICTORY: NIKKE",
           "minutes": 44
         },
@@ -181,12 +177,12 @@
           "minutes": 13
         },
         {
-          "game": "Arknights Endfield",
+          "game": "BlazBlue: Cross Tag Battle",
           "minutes": 12
         },
         {
-          "game": "BlazBlue: Cross Tag Battle",
-          "minutes": 12
+          "game": "Arknights Endfield",
+          "minutes": 10
         },
         {
           "game": "NTE: Neverness to Everness",
@@ -888,101 +884,6 @@
     },
     {
       "bucket_type": "week",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-29",
-      "items": [
-        {
-          "game": "DNF DUEL",
-          "minutes": 1167
-        },
-        {
-          "game": "Million Arthur: Arcana Blood",
-          "minutes": 736
-        },
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 729
-        },
-        {
-          "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
-          "minutes": 388
-        },
-        {
-          "game": "StarWard",
-          "minutes": 301
-        },
-        {
-          "game": "Arknights: Endfield",
-          "minutes": 277
-        },
-        {
-          "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 222
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 146
-        },
-        {
-          "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 130
-        },
-        {
-          "game": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-          "minutes": 129
-        },
-        {
-          "game": "Yu-Gi-Oh! Master Duel",
-          "minutes": 100
-        },
-        {
-          "game": "Escape from Tarkov",
-          "minutes": 86
-        },
-        {
-          "game": "Street Fighter 6",
-          "minutes": 84
-        },
-        {
-          "game": "Magic: The Gathering Arena",
-          "minutes": 67
-        },
-        {
-          "game": "Avatar Legends: The Fighting Game",
-          "minutes": 46
-        },
-        {
-          "game": "Overwatch",
-          "minutes": 45
-        },
-        {
-          "game": "Fatal Fury: City of the Wolves",
-          "minutes": 18
-        },
-        {
-          "game": "MTGA",
-          "minutes": 17
-        },
-        {
-          "game": "Zenless Zone Zero",
-          "minutes": 16
-        },
-        {
-          "game": "WITCH ON THE HOLY NIGHT",
-          "minutes": 9
-        },
-        {
-          "game": "Strinova",
-          "minutes": 6
-        },
-        {
-          "game": "Duet Night Abyss",
-          "minutes": 4
-        }
-      ]
-    },
-    {
-      "bucket_type": "week",
       "start_date": "2026-11-30",
       "end_date": "2026-12-06",
       "items": [
@@ -1307,25 +1208,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "items": [
-        {
-          "game": "DNF Duel",
-          "minutes": 291
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 31
-        },
-        {
-          "game": "Strinova",
-          "minutes": 4
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-23",
       "end_date": "2026-12-23",
       "items": [
@@ -1454,6 +1336,21 @@
       "items": [
         {
           "game": "DNF Duel",
+          "minutes": 106
+        },
+        {
+          "game": "Sakura Arms: Radiant Duels",
+          "minutes": 82
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "items": [
+        {
+          "game": "Sakura Arms: Radiant Duels",
           "minutes": 60
         }
       ]
