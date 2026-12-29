@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:00:00+09:00",
+  "generated_at": "2026-12-30T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -13,16 +13,16 @@
       "end_date": "2026-07-31",
       "items": [
         {
-          "game": "Guilty Gear: Strive",
-          "minutes": 3178
-        },
-        {
           "game": "Wuthering Waves",
-          "minutes": 3107
+          "minutes": 3103
         },
         {
           "game": "MARVEL Tōkon: Fighting Souls OPEN BETA",
           "minutes": 2767
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 2761
         },
         {
           "game": "Palworld",
@@ -34,15 +34,15 @@
         },
         {
           "game": "DNF Duel",
-          "minutes": 2249
+          "minutes": 2243
         },
         {
           "game": "Strinova",
-          "minutes": 2143
+          "minutes": 1998
         },
         {
           "game": "Neverness to Everness",
-          "minutes": 727
+          "minutes": 720
         },
         {
           "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
@@ -93,10 +93,6 @@
           "minutes": 139
         },
         {
-          "game": "Dead by Daylight",
-          "minutes": 139
-        },
-        {
           "game": "Fatal Fury: City of the Wolves",
           "minutes": 135
         },
@@ -125,8 +121,8 @@
           "minutes": 84
         },
         {
-          "game": "Kiou",
-          "minutes": 78
+          "game": "Dead by Daylight",
+          "minutes": 84
         },
         {
           "game": "The Rumble Fish 2",
@@ -134,7 +130,7 @@
         },
         {
           "game": "StarWard",
-          "minutes": 69
+          "minutes": 66
         },
         {
           "game": "MEmu",
@@ -143,6 +139,10 @@
         {
           "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
           "minutes": 61
+        },
+        {
+          "game": "Kiou",
+          "minutes": 54
         },
         {
           "game": "Mary Skelter Finale",
@@ -1208,17 +1208,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "items": [
-        {
-          "game": "DNF Duel",
-          "minutes": 310
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-24",
       "end_date": "2026-12-24",
       "items": [
@@ -1350,8 +1339,35 @@
       "end_date": "2026-12-29",
       "items": [
         {
+          "game": "Phantom Breaker: Omnia",
+          "minutes": 224
+        },
+        {
           "game": "Sakura Arms: Radiant Duels",
-          "minutes": 60
+          "minutes": 126
+        },
+        {
+          "game": "DNF Duel",
+          "minutes": 89
+        },
+        {
+          "game": "Marvel Tokon: Fighting Souls",
+          "minutes": 27
+        },
+        {
+          "game": "StarWard",
+          "minutes": 20
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "items": [
+        {
+          "game": "DNF Duel",
+          "minutes": 1
         }
       ]
     }
