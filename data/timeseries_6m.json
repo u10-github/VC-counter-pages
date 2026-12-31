@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:00:00+09:00",
+  "generated_at": "2027-01-01T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -13,16 +13,12 @@
       "end_date": "2026-07-31",
       "items": [
         {
-          "game": "Wuthering Waves",
-          "minutes": 2978
-        },
-        {
           "game": "MARVEL Tōkon: Fighting Souls OPEN BETA",
           "minutes": 2767
         },
         {
-          "game": "Guilty Gear: Strive",
-          "minutes": 2527
+          "game": "Wuthering Waves",
+          "minutes": 2760
         },
         {
           "game": "Palworld",
@@ -33,12 +29,16 @@
           "minutes": 2262
         },
         {
+          "game": "Guilty Gear: Strive",
+          "minutes": 2234
+        },
+        {
           "game": "DNF Duel",
-          "minutes": 2140
+          "minutes": 2137
         },
         {
           "game": "Strinova",
-          "minutes": 1984
+          "minutes": 1711
         },
         {
           "game": "Neverness to Everness",
@@ -57,12 +57,12 @@
           "minutes": 345
         },
         {
-          "game": "Street Fighter 6",
-          "minutes": 300
-        },
-        {
           "game": "Arknights: Endfield",
           "minutes": 278
+        },
+        {
+          "game": "Street Fighter 6",
+          "minutes": 232
         },
         {
           "game": "JoJo’s Bizarre Adventure: All-Star Battle R",
@@ -71,10 +71,6 @@
         {
           "game": "Sakura Arms ~Radiant Duels~ Demo",
           "minutes": 201
-        },
-        {
-          "game": "NARAKA: BLADEPOINT",
-          "minutes": 180
         },
         {
           "game": "MapleStory",
@@ -90,15 +86,7 @@
         },
         {
           "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 139
-        },
-        {
-          "game": "Fatal Fury: City of the Wolves",
-          "minutes": 135
-        },
-        {
-          "game": "MECCHA CHAMELEON",
-          "minutes": 118
+          "minutes": 137
         },
         {
           "game": "BlueStacks 5",
@@ -113,6 +101,10 @@
           "minutes": 102
         },
         {
+          "game": "Fatal Fury: City of the Wolves",
+          "minutes": 97
+        },
+        {
           "game": "Call of Duty®: Black Ops 6",
           "minutes": 95
         },
@@ -121,16 +113,16 @@
           "minutes": 84
         },
         {
-          "game": "Dead by Daylight",
-          "minutes": 84
-        },
-        {
           "game": "The Rumble Fish 2",
           "minutes": 72
         },
         {
+          "game": "Dead by Daylight",
+          "minutes": 70
+        },
+        {
           "game": "StarWard",
-          "minutes": 66
+          "minutes": 64
         },
         {
           "game": "Atelier Resleriana: The Red Alchemist & The White Guardian",
@@ -161,6 +153,10 @@
           "minutes": 31
         },
         {
+          "game": "MECCHA CHAMELEON",
+          "minutes": 19
+        },
+        {
           "game": "Dragon Quest X: Inishie no Ryuu no Denshou Online",
           "minutes": 17
         },
@@ -175,10 +171,6 @@
         {
           "game": "BlazBlue: Cross Tag Battle",
           "minutes": 12
-        },
-        {
-          "game": "Arknights Endfield",
-          "minutes": 10
         },
         {
           "game": "NTE: Neverness to Everness",
@@ -201,7 +193,7 @@
           "minutes": 3
         },
         {
-          "game": "Unity Hub",
+          "game": "NARAKA: BLADEPOINT",
           "minutes": 3
         },
         {
@@ -893,7 +885,7 @@
         },
         {
           "game": "DNF Duel",
-          "minutes": 2381
+          "minutes": 2387
         },
         {
           "game": "Guilty Gear: Strive",
@@ -920,12 +912,12 @@
           "minutes": 594
         },
         {
-          "game": "Phantom Breaker: Omnia",
-          "minutes": 437
+          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
+          "minutes": 476
         },
         {
-          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
-          "minutes": 338
+          "game": "Phantom Breaker: Omnia",
+          "minutes": 475
         },
         {
           "game": "Yu-Gi-Oh! Master Duel",
@@ -1387,21 +1379,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "items": [
-        {
-          "game": "DNF Duel",
-          "minutes": 213
-        },
-        {
-          "game": "Strinova",
-          "minutes": 14
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-26",
       "end_date": "2026-12-26",
       "items": [
@@ -1573,16 +1550,16 @@
       "end_date": "2026-12-31",
       "items": [
         {
+          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
+          "minutes": 194
+        },
+        {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 75
+          "minutes": 113
         },
         {
           "game": "DNF Duel",
-          "minutes": 60
-        },
-        {
-          "game": "Sekiro: Shadows Die Twice - Game of the Year Edition",
-          "minutes": 56
+          "minutes": 66
         },
         {
           "game": "Guilty Gear: Strive",
@@ -1593,6 +1570,12 @@
           "minutes": 30
         }
       ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "items": []
     }
   ]
 }
