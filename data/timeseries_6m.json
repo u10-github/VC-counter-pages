@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:00:00+09:00",
+  "generated_at": "2027-01-02T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -18,27 +18,27 @@
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 2760
+          "minutes": 2690
         },
         {
           "game": "Palworld",
           "minutes": 2324
         },
         {
-          "game": "Phantom Breaker: Omnia",
-          "minutes": 2262
-        },
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 2234
-        },
-        {
           "game": "DNF Duel",
           "minutes": 2137
         },
         {
+          "game": "Guilty Gear: Strive",
+          "minutes": 2129
+        },
+        {
+          "game": "Phantom Breaker: Omnia",
+          "minutes": 2013
+        },
+        {
           "game": "Strinova",
-          "minutes": 1711
+          "minutes": 1690
         },
         {
           "game": "Neverness to Everness",
@@ -1379,61 +1379,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "items": [
-        {
-          "game": "DNF Duel",
-          "minutes": 612
-        },
-        {
-          "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 297
-        },
-        {
-          "game": "Wuthering Waves",
-          "minutes": 122
-        },
-        {
-          "game": "Silver Palace",
-          "minutes": 120
-        },
-        {
-          "game": "Power Rangers - Battle for The Grid",
-          "minutes": 53
-        },
-        {
-          "game": "Arknights: Endfield",
-          "minutes": 33
-        },
-        {
-          "game": "StarWard",
-          "minutes": 32
-        },
-        {
-          "game": "Magic The Gathering Arena",
-          "minutes": 22
-        },
-        {
-          "game": "FINAL FANTASY XIV ONLINE",
-          "minutes": 15
-        },
-        {
-          "game": "Fatal Fury: City of the Wolves",
-          "minutes": 12
-        },
-        {
-          "game": "Guilty Gear: Strive",
-          "minutes": 12
-        },
-        {
-          "game": "ARKNIGHTS: ENDFIELD",
-          "minutes": 1
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-27",
       "end_date": "2026-12-27",
       "items": [
@@ -1575,7 +1520,47 @@
       "bucket_type": "day",
       "start_date": "2027-01-01",
       "end_date": "2027-01-01",
-      "items": []
+      "items": [
+        {
+          "game": "DNF Duel",
+          "minutes": 117
+        },
+        {
+          "game": "StarWard",
+          "minutes": 61
+        },
+        {
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 42
+        },
+        {
+          "game": "Battle Fantasia -Revised Edition-",
+          "minutes": 30
+        },
+        {
+          "game": "Slay the Spire II",
+          "minutes": 20
+        },
+        {
+          "game": "Balatro",
+          "minutes": 14
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "items": [
+        {
+          "game": "DNF Duel",
+          "minutes": 12
+        },
+        {
+          "game": "Battle Fantasia -Revised Edition-",
+          "minutes": 6
+        }
+      ]
     }
   ]
 }
