@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:00:00+09:00",
+  "generated_at": "2027-01-03T01:00:00+09:00",
   "timezone": "Asia/Tokyo",
   "policy": {
     "recent_daily_days": 7,
@@ -18,7 +18,7 @@
         },
         {
           "game": "Wuthering Waves",
-          "minutes": 2690
+          "minutes": 2641
         },
         {
           "game": "Palworld",
@@ -26,19 +26,19 @@
         },
         {
           "game": "DNF Duel",
-          "minutes": 2137
+          "minutes": 1935
         },
         {
           "game": "Guilty Gear: Strive",
-          "minutes": 2129
+          "minutes": 1889
         },
         {
           "game": "Phantom Breaker: Omnia",
-          "minutes": 2013
+          "minutes": 1820
         },
         {
           "game": "Strinova",
-          "minutes": 1690
+          "minutes": 1591
         },
         {
           "game": "Neverness to Everness",
@@ -47,10 +47,6 @@
         {
           "game": "UNDER NIGHT IN-BIRTH II Sys:Celes",
           "minutes": 524
-        },
-        {
-          "game": "BlazBlue Centralfiction",
-          "minutes": 373
         },
         {
           "game": "Genshin Impact",
@@ -69,10 +65,6 @@
           "minutes": 216
         },
         {
-          "game": "Sakura Arms ~Radiant Duels~ Demo",
-          "minutes": 201
-        },
-        {
           "game": "MapleStory",
           "minutes": 156
         },
@@ -87,6 +79,14 @@
         {
           "game": "ARKNIGHTS: ENDFIELD",
           "minutes": 137
+        },
+        {
+          "game": "BlazBlue Centralfiction",
+          "minutes": 131
+        },
+        {
+          "game": "Sakura Arms ~Radiant Duels~ Demo",
+          "minutes": 119
         },
         {
           "game": "BlueStacks 5",
@@ -1379,33 +1379,6 @@
     },
     {
       "bucket_type": "day",
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "items": [
-        {
-          "game": "Granblue Fantasy Versus: Rising",
-          "minutes": 318
-        },
-        {
-          "game": "DNF Duel",
-          "minutes": 314
-        },
-        {
-          "game": "Silver Palace",
-          "minutes": 101
-        },
-        {
-          "game": "StarWard",
-          "minutes": 40
-        },
-        {
-          "game": "Strinova",
-          "minutes": 1
-        }
-      ]
-    },
-    {
-      "bucket_type": "day",
       "start_date": "2026-12-28",
       "end_date": "2026-12-28",
       "items": [
@@ -1553,12 +1526,47 @@
       "end_date": "2027-01-02",
       "items": [
         {
+          "game": "Street Fighter 6",
+          "minutes": 156
+        },
+        {
           "game": "DNF Duel",
-          "minutes": 12
+          "minutes": 132
+        },
+        {
+          "game": "StarWard",
+          "minutes": 82
+        },
+        {
+          "game": "Guilty Gear: Strive",
+          "minutes": 27
+        },
+        {
+          "game": "FINAL FANTASY XIV ONLINE",
+          "minutes": 18
+        },
+        {
+          "game": "Silver Palace",
+          "minutes": 14
         },
         {
           "game": "Battle Fantasia -Revised Edition-",
           "minutes": 6
+        }
+      ]
+    },
+    {
+      "bucket_type": "day",
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "items": [
+        {
+          "game": "DNF Duel",
+          "minutes": 120
+        },
+        {
+          "game": "Street Fighter 6",
+          "minutes": 60
         }
       ]
     }
